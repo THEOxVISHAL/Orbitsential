@@ -35,6 +35,11 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install boto3 botocore onnxruntime rasterio scipy pandas pillow shapely pyproj google-genai python-dotenv reportlab
+          python -m pip install opencv-python-headless faiss-cpu groq
+          python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Check enforcement pipeline dependencies
+        run: python -c "import run_enforcement_pipeline, groq"
 
       - name: Download ONNX Segmentation Model
         id: download_model
