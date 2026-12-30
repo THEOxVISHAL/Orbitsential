@@ -5,12 +5,12 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261229-255",
+        "site_id": "LKO-ENC-20261230-255",
         "zone_name": "Gomti River Protected Floodplain",
         "area_sqm": 149600.0,
         "latitude": 26.86717,
         "longitude": 80.9255,
-        "sam2_comparison_image": "monitoring_results/chips/LKO-ENC-20261229-255_sam2_comparison.png",
+        "sam2_comparison_image": "monitoring_results/chips/LKO-ENC-20261230-255_sam2_comparison.png",
         "sam2_metrics": {
           "architecture": "Meta SAM 2 (Segment Anything Model 2 - FAIR)",
           "prompt_type": "Centroid Point Prompt (x, y)",
@@ -98,12 +98,12 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261229-047",
+        "site_id": "LKO-ENC-20261230-047",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
         "area_sqm": 105100.0,
         "latitude": 26.93633,
         "longitude": 80.99019,
-        "sam2_comparison_image": "monitoring_results/chips/LKO-ENC-20261229-047_sam2_comparison.png",
+        "sam2_comparison_image": "monitoring_results/chips/LKO-ENC-20261230-047_sam2_comparison.png",
         "sam2_metrics": {
           "architecture": "Meta SAM 2 (Segment Anything Model 2 - FAIR)",
           "prompt_type": "Centroid Point Prompt (x, y)",
@@ -191,12 +191,12 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261229-057",
+        "site_id": "LKO-ENC-20261230-057",
         "zone_name": "Kukrail Reserve Forest & Sanctuary Buffer",
         "area_sqm": 64600.0,
         "latitude": 26.93218,
         "longitude": 80.98457,
-        "sam2_comparison_image": "monitoring_results/chips/LKO-ENC-20261229-057_sam2_comparison.png",
+        "sam2_comparison_image": "monitoring_results/chips/LKO-ENC-20261230-057_sam2_comparison.png",
         "sam2_metrics": {
           "architecture": "Meta SAM 2 (Segment Anything Model 2 - FAIR)",
           "prompt_type": "Centroid Point Prompt (x, y)",
@@ -284,12 +284,12 @@
     {
       "type": "Feature",
       "properties": {
-        "site_id": "LKO-ENC-20261229-218",
+        "site_id": "LKO-ENC-20261230-218",
         "zone_name": "Gomti River Protected Floodplain",
         "area_sqm": 48000.0,
         "latitude": 26.87408,
         "longitude": 80.91398,
-        "sam2_comparison_image": "monitoring_results/chips/LKO-ENC-20261229-218_sam2_comparison.png",
+        "sam2_comparison_image": "monitoring_results/chips/LKO-ENC-20261230-218_sam2_comparison.png",
         "sam2_metrics": {
           "architecture": "Meta SAM 2 (Segment Anything Model 2 - FAIR)",
           "prompt_type": "Centroid Point Prompt (x, y)",
